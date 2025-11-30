@@ -149,7 +149,7 @@ export default function Hero() {
             <h1
               className={`text-6xl md:text-7xl lg:text-8xl font-black leading-tight transition-all duration-1000 delay-200 ${isLoaded ? "translate-y-0" : "translate-y-full"}`}
             >
-              <span className="block text-white mb-2">Hello,</span>
+              <span className="block text-white mb-2">Hello !</span>
               <span className="block bg-gradient-to-r from-cyan-400 via-purple-500 to-pink-500 bg-clip-text text-transparent animate-gradient-x">
                 I'm Ashish
               </span>

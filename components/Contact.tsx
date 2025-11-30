@@ -101,20 +101,27 @@ export default function Contact() {
               <h6 className="font-bold mb-6 text-white">Follow Me</h6>
               <div className="flex space-x-4">
                 {[
-                  { icon: "💼", label: "LinkedIn" },
-                  { icon: "🐙", label: "GitHub" },
-                  { icon: "🐦", label: "Twitter" },
+                  { icon: "/contact-icons/linkedin.png", label: "LinkedIn", link: "https://www.linkedin.com/in/ashish-deshmukh09/" },
+                  { icon: "/contact-icons/github.png", label: "GitHub", link: "https://github.com" },
+                  { icon: "/contact-icons/instagram.png", label: "Instagram", link: "https://www.instagram.com/ashish_deshmukh84/" },
                 ].map((social, index) => (
                   <a
                     key={index}
-                    href="#"
-                    className="w-12 h-12 bg-gray-800 rounded-full shadow-lg flex items-center justify-center text-xl hover:bg-cyan-600 hover:text-white transition-all duration-300 hover:-translate-y-1 border border-gray-700"
+                    href={social.link}
+                    target="_blank"
+                    className="w-12 h-12 bg-gray-800 rounded-full shadow-lg flex items-center justify-center hover:bg-cyan-600 transition-all duration-300 hover:-translate-y-1 border border-gray-700"
                   >
-                    {social.icon}
+                    <img
+                      src={social.icon}
+                      alt={social.label}
+                      className="w-6 h-6"
+                    />
                   </a>
                 ))}
               </div>
             </div>
+
+
           </div>
 
           <div className="contact-form">
