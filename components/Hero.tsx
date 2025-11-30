@@ -20,7 +20,7 @@ function EtherealRing() {
         ringRef.current.material.opacity = opacity
       }
     }
-  })
+  })     
 
   return (
     <Float speed={0.8} rotationIntensity={0.2} floatIntensity={0.5}>
